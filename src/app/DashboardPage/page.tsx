@@ -1,0 +1,10 @@
+import React, { Suspense } from "react";
+import DashboardPageClient from "./DashboardPageClient";
+
+export default function DashboardPage() {
+  return (
+    <Suspense fallback={<div>Cargando...</div>}>
+      <DashboardPageClient />
+    </Suspense>
+  );
+}
